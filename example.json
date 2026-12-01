@@ -1,0 +1,55 @@
+{
+  "request": {
+    "planned": [
+      {
+        "id": "001",
+        "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "id": "002",
+        "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      {
+        "id": "003",
+        "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      {
+        "id": "004",
+        "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    ],
+    "applied": [
+      {
+        "id": "003",
+        "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      {
+        "id": "001",
+        "digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      {
+        "id": "local",
+        "digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    ]
+  },
+  "result": {
+    "safe_next": null,
+    "applied_prefix": 0,
+    "pending": [
+      "004"
+    ],
+    "missing_before_applied": [
+      "002"
+    ],
+    "out_of_order": [
+      "001"
+    ],
+    "digest_mismatch": [
+      "001"
+    ],
+    "unexpected": [
+      "local"
+    ]
+  }
+}
